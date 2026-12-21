@@ -1,0 +1,15 @@
+D:\ROUTE\Shop\Shopmaster\Shopmaster\bin\Debug\net10.0\Shopmaster.exe
+D:\ROUTE\Shop\Shopmaster\Shopmaster\bin\Debug\net10.0\Shopmaster.deps.json
+D:\ROUTE\Shop\Shopmaster\Shopmaster\bin\Debug\net10.0\Shopmaster.runtimeconfig.json
+D:\ROUTE\Shop\Shopmaster\Shopmaster\bin\Debug\net10.0\Shopmaster.dll
+D:\ROUTE\Shop\Shopmaster\Shopmaster\bin\Debug\net10.0\Shopmaster.pdb
+D:\ROUTE\Shop\Shopmaster\Shopmaster\obj\Debug\net10.0\Shopmaster.GeneratedMSBuildEditorConfig.editorconfig
+D:\ROUTE\Shop\Shopmaster\Shopmaster\obj\Debug\net10.0\Shopmaster.AssemblyInfoInputs.cache
+D:\ROUTE\Shop\Shopmaster\Shopmaster\obj\Debug\net10.0\Shopmaster.AssemblyInfo.cs
+D:\ROUTE\Shop\Shopmaster\Shopmaster\obj\Debug\net10.0\Shopmaster.csproj.CoreCompileInputs.cache
+D:\ROUTE\Shop\Shopmaster\Shopmaster\obj\Debug\net10.0\Shopmaster.dll
+D:\ROUTE\Shop\Shopmaster\Shopmaster\obj\Debug\net10.0\refint\Shopmaster.dll
+D:\ROUTE\Shop\Shopmaster\Shopmaster\obj\Debug\net10.0\Shopmaster.pdb
+D:\ROUTE\Shop\Shopmaster\Shopmaster\obj\Debug\net10.0\Shopmaster.genruntimeconfig.cache
+D:\ROUTE\Shop\Shopmaster\Shopmaster\obj\Debug\net10.0\ref\Shopmaster.dll
+D:\ROUTE\Shop\Shopmaster\Shopmaster\obj\Debug\net10.0\Shopmaster.csproj.Up2Date
